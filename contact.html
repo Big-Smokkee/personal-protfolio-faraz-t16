@@ -4,46 +4,65 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link rel="stylesheet" href="./styles/contacts.css">
     <title>My Website</title>
 </head>
 
 <body>
     <header>
         <nav>
-            <a href="./index.html">Home</a>
-            <a href="./skills.html">Skills</a>
-            <a href="./contact.html">Contact me</a>
+            <div class="henten">
+                <h3 style="color: white;">Md. Fardin Faraz</h3>
+                <a style="color:white;" href="./index.html">Home</a>
+                <a style="color:white;" href="./skills.html" target="_blank">Skills</a>
+                <!-- <a class="button-style" style="color:green;" href="./contact.html" target="_blank">Contact me</a> -->
+                 <button class="button-style">
+                    <a style="color: green;" href="./contact.html" target="_blank">Contact</a>
+                 </button>
+
+            </div>
         </nav>
     </header>
+    <main>
+        <h1>Lets have a chat</h1>
+        <div class="box">
+            <section>
+                <div class="contactForm">
+                    <form action="">
+                        <label for="text">Name:
+                            <br>
+                            <input type="text" placeholder="    Hasnat Abdullah">
+                        </label>
+                        <br>
+                        <label for="email">Email:
+                            <br>
+                            <input type="email" name="" id="" placeholder="    captainhasnat.bd@gmail.com">
+                        </label>
 
-    <div>
-        <h2>Contact Me</h2>
-    </div>
-    <div class="contactForm">
-        <form action="">
-            <label for="text">Name:
-                <input type="text" placeholder="Enter your name">
-            </label>
-            <br>
-            <label for="email">Email:
-                <input type="email" name="" id="" placeholder="Enter your email">
-            </label>
+                        <br>
+                        <label for="text">Message: </label>
+                        <br>
+                        <textarea name="" id="" rows="4" cols="50" placeholder="    Your message here"></textarea>
+                        <br>
+                        <input style="color: white; background-color: green; width: 100px;" type="submit" value="Send">
+                        <br>
+                    </form>
+                </div>
+            </section>
+            <section>
+                <img src="./Images/IMG-20250805-WA0100.jpg" alt=" My Photo Man"  width="50%">
+            </section>
 
-            <br>
-            <label for="text">Message: </label>
-            <br>
-            <textarea name="" id="" rows="4" cols="50" placeholder="Write a Message"></textarea>
-            <br>
-            <input type="submit" value="Send">
-            <br>
-        </form>
-
-    </div>
+        </div>
+    </main>
+    
 
     <footer>
-        <p>
-            <small>© 2025 Md. Fardin Faraz</small>
-        </p>
+        <small class="henten">
+            <p style="color:white;">Created with &#x1F90D; by Fardin</p>
+            <p style="color:white;">Copywrite © 2025</p>
+        </small>
     </footer>
 
 </body>
